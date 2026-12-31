@@ -1,0 +1,253 @@
+# buildings
+## Draw and compare
++plan-sheet-maker|Plan Sheet Maker|Turn a simple floor plan into A3 sheets with dimensions, elevations and schedules.
++ifc-model-compare|IFC Model Compare|List everything that changed between two versions of a building model.
++bim-element-identity-audit|BIM Identity Audit|Find elements in a building model that share the same ID.
++architectural-brief-audit|Room Brief Audit|Check the room sizes you asked for against the ones in the plan.
++floorplan-rectangle-overlap|Room Overlap Check|Find rooms that are drawn on top of each other, and by how much.
++building-space-adjacency-audit|Room Neighbors Check|Check that the right rooms are next to each other in a plan.
+## Check the design
++sun-shade-study|Sun and Shade Study|See sun hours, shadows and how deep an overhang must be.
++frame-first-check|Frame First Check|Get an early look at beam, column and footing sizes. It does not replace an engineer.
++building-quantity-cost-estimator|Building Cost Estimator|Turn quantities and your own local prices into a cost, with waste and a reserve.
+# video
+## Make it
++blender-scene-builder|Blender Scene Builder|Describe a 3D scene in a small file and let Blender build it.
++remotion-studio|Remotion Studio|Make animated title cards with set timing for Remotion.
++fusion-engine|Fusion Titles|Generate title graphics for DaVinci Resolve's Fusion.
++natural-narration|Natural Narration|Split a script into parts and speak it with a local Piper voice.
++caption-studio|Caption Studio|Turn a timed transcript into SRT and WebVTT captions.
++image-studio|Image Studio|Make repeatable prompt and seed variations for ComfyUI.
++video-production-engine|Video Production Engine|Join numbered frames and a narration track into an MP4.
++cinema-engine|Cinema Engine|Follow one production from Blender to Resolve with proof at every stage.
++cinematic-color-pipeline|Cinematic Color Pipeline|Plan the color steps from Blender to Resolve and catch mismatches.
++blender-mcp|Blender MCP|Let an AI assistant check and build simple Blender scenes.
++comfyui-mcp|ComfyUI MCP|Let an AI assistant follow the ComfyUI queue and send a reviewed job.
++davinci-mcp|DaVinci MCP|Let an AI assistant read Resolve's status and start scratch timelines.
+## Edit and render
++resolve-timeline-builder|Resolve Timeline Builder|Build a Resolve edit from a plain list of clips.
++resolve-render-manager|Resolve Render Manager|Follow the Resolve render queue and add one approved job.
++blender-resolve-bridge|Blender to Resolve Bridge|Check a finished Blender render and import it into Resolve.
++blackmagic-cloud-bridge|Blackmagic Cloud Bridge|Match local and proxy media with a Resolve project library.
++fairlight-automation|Fairlight Automation|Check which sounds sit on which audio tracks in Resolve.
++blender-render-worker|Blender Render Worker|Run one Blender render in the background, in its own folder.
++blender-frame-scheduler|Blender Frame Scheduler|Share an animation's frames between several render machines.
++gpu-render-farm|GPU Render Farm|Queue render jobs and send each to a graphics card with enough memory.
++blender-frame-integrity|Blender Frame Integrity|Find missing, damaged or wrong-size frames in a render.
++production-sharing|Production Sharing|Hand renders from a Windows PC to shared storage, with a backup path.
++media-aspect-fit-planner|Aspect Fit Planner|Fit a wide video into an upright frame, with a ready ffmpeg filter.
+## Check the picture
++frame-flicker-detector|Flicker Detector|Catch short flashes of brightness between frames.
++frame-cadence-auditor|Frame Cadence Auditor|Find uneven, repeated or missing frames.
++camera-motion-smoothness|Camera Motion Smoothness|Find sudden jumps in camera movement.
++shot-pacing-audit|Shot Pacing Audit|Find the cuts and flag shots that are too short or too long.
++video-quality-inspector|Video Quality Inspector|Look for frozen pictures and silence in a finished video.
++visual-reuse-auditor|Visual Reuse Auditor|See how much of a new video repeats pictures from your archive.
++cross-video-originality|Cross-Video Originality|Find clips reused from another video, even when mirrored.
++thumbnail-technical-audit|Thumbnail Audit|Check a thumbnail's size, contrast and sharpness.
++media-safe-area-audit|Safe Area Check|Find titles and logos that sit too close to the edge of the frame.
+## Check the sound and words
++narration-acoustic-auditor|Narration Auditor|Measure loudness changes, long silences and clipping.
++audio-video-sync-auditor|Audio and Video Sync|Measure how far sound and picture are apart, using a test clip.
++caption-readability-audit|Caption Readability|Find captions that go by too fast to read.
++narration-visual-coverage|Narration Coverage|Find spoken points that the pictures never show.
+## Approve and publish
++media-approval-gate|Media Approval Gate|Release a video only after someone has watched and heard that exact file.
++media-correction-planner|Correction Planner|Turn a list of faults into a short plan of fixes.
++media-correction-invalidator|Correction Tracker|See which approvals no longer count after a change.
++video-revision-diff|Video Revision Diff|Check that a fix changed only the part it should.
++media-rights-ledger|Media Rights Ledger|Check that every clip, song and voice may be used.
++media-performance-benchmark|Media Benchmark|Compare how long the same media job takes, fairly.
++youtube-publisher|YouTube Publisher|Prepare a private YouTube upload and send it when you allow it.
++video-publication-reconciler|Upload Reconciler|Find out if an unclear upload really arrived, without sending it twice.
++video-quota-budget|Upload Quota Budget|Plan uploads within a daily limit.
++publication-retry-policy|Upload Retry Policy|Decide when it is safe to try a failed upload again.
+# heat
+## Keep cool
++room-heat-check|Room Heat Check|Find out what would cool a home most: roof paint, shades, insulation or night air.
++building-envelope-heat-loss|Heat Loss Estimate|See how much heat gets through each wall, window, roof and gap.
++thermal-monitor|Thermal Monitor|Read a Linux computer's temperatures and warn at your own limit.
+thermal-log-summary|Thermal Log Summary|See the trend in a temperature log and the time spent too hot.
+## Stay powered
+ups-energy-runtime-model|UPS Runtime Model|Estimate how long a battery backup will last.
+power-sample-energy-audit|Energy From Readings|Turn power readings into energy used, without guessing over gaps.
+# ai
+## Ask
++ollama-checked-answers|Checked Answers|Ask a local model and have its math and mistakes checked.
++openwebui-bridge|Open WebUI Bridge|Send one question to Open WebUI from your own script.
++ai-web-search|AI Web Search|Give a model clean web results from your own SearXNG.
++multilingual-ocr|Multilingual OCR|Read text from pictures with Tesseract, with a score for each word.
++evidence-constrained-ai-advice|Evidence-Bound Advice|Let a model recommend only what the measured facts allow.
++ai-workbench|AI Workbench|Keep versions of your prompts and compare them.
+## Connect an assistant (MCP)
++mcp-receipt-proxy|MCP Receipt Proxy|Stop a lost answer from running the same tool twice.
++mcp-gateway|MCP Gateway|Reach several MCP servers through one, with only the calls you allow.
++mcp-inspector|MCP Inspector|See what tools an MCP server offers without running any.
++mcp-discovery|MCP Discovery|Search a reviewed catalog of MCP tools.
++mcp-toolkit|MCP Toolkit|Give an assistant three handy text search tools.
++mikrotik-mcp|MikroTik MCP|Let an AI assistant read your router's health.
++truenas-mcp|TrueNAS MCP|Let an AI assistant read your storage health.
++ollama-mcp|Ollama MCP|Let an AI assistant see your local models.
++grafana-mcp|Grafana MCP|Let an AI assistant see your Grafana health and dashboards.
++netops-mcp|NetOps MCP|Let an AI assistant read network ports and counters.
++system-control-mcp|System MCP|Let an AI assistant read processor, memory and disk use.
+tool-call-contract-audit|Tool Call Audit|Check an AI's tool call against the rules before it runs.
+## Search your own documents
+offline-bm25-search|Offline Search|Rank your documents by keywords, without the internet.
+offline-document-chunker|Document Chunker|Split long text into overlapping pieces you can trace back.
+context-budget-packer|Context Packer|Fit the best passages into a model's limit.
+vector-cosine-search-lab|Vector Search Lab|Rank embeddings by exact similarity.
+retrieval-ranking-evaluator|Search Evaluator|Score how good your search results are.
+reciprocal-rank-fusion|Search Result Merger|Combine several ranked lists into one fair ranking.
++project-scoped-note-index|Project Note Index|Search notes while keeping each project separate.
+## Run agents and jobs
++ai-broker|AI Broker|Send each request to a backend that is healthy and has room.
++ai-v8-community|AI Workflow Runner|Run small data steps in the right order, within limits.
++specialist-task-hub|Specialist Task Hub|Hand typed tasks to the worker that can do them.
++openclaw-integration|OpenClaw Probe|Check that an OpenClaw gateway is up and ready.
++opencode-bridge|OpenCode Bridge|Sum up what an OpenCode session did.
++webui-file-sync|WebUI File Sync|Compare Open WebUI exports and find safe changes.
++bounded-diagnostic-projection|Safe Diagnostics|Pass only the allowed fields to an outside adviser.
+## Measure and plan
++llm-benchmark-engine|LLM Benchmark|Measure how fast an Ollama model reads and writes.
++ai-benchmark-suite|CPU Benchmark Suite|Time repeatable processor and text jobs.
++local-ai-monitor|Local AI Monitor|Track which models are loaded and how full the memory is.
++gpu-resource-guardian|GPU Guardian|Let a job start only if your AI models keep enough memory.
+kv-cache-memory-planner|KV Cache Planner|Work out the memory a long context needs.
+quantized-weight-memory-model|Model Size Planner|Work out how much space a compressed model takes.
+classification-evaluation-kit|Classifier Scorecard|Measure accuracy, precision and recall for each class.
+# servers
+## Keep it running
++last-machine-standing|Last Machine Standing|Keep shared jobs on exactly one machine, even when only one is left.
++ha-controller|HA Controller|Recommend when a standby may take over, with proof.
++distributed-fencing|Distributed Fencing|Refuse writes from a machine that lost its turn.
+lease-fencing-lab|Lease Fencing Lab|See how old owners are locked out when a lease ends.
+quorum-availability-planner|Quorum Planner|See if a cluster still has a majority after failures.
++distributed-service-registry|Service Registry|Record who runs what, and spot two owners.
++service-watchdog|Service Watchdog|Track failing services and suggest a restart, not too often.
++standby-drill-certifier|Standby Drill Certifier|Prove that a failover practice really worked.
+health-hysteresis-monitor|Steady Health Monitor|Study health checks that ignore short blips.
+service-dependency-planner|Service Start Planner|Find the safe order to start and stop services.
+maintenance-wave-planner|Maintenance Planner|Plan updates in waves so enough machines stay up.
+workload-placement-planner|Workload Placement|See which jobs fit on which machine.
+weighted-rendezvous-lab|Rendezvous Hashing Lab|See how work moves when a machine leaves.
+circuit-breaker-replay-lab|Circuit Breaker Lab|Replay how a service stops calling a broken one.
+## Back up and restore
++restore-verification-engine|Restore Verification|Prove that a restored backup is complete and unchanged.
+backup-manifest-audit|Backup Manifest Audit|List a folder's files and check a restored copy against it.
+backup-recovery-point-auditor|Recovery Point Auditor|Find backups that are older than you allow.
+snapshot-restore-chain-audit|Restore Chain Audit|Check that every link of an incremental backup is there.
+snapshot-retention-planner|Snapshot Retention Planner|Decide which daily, weekly and monthly snapshots to keep.
+sqlite-snapshot-integrity-audit|SQLite Snapshot Audit|Check that an SQLite copy is healthy.
++sqlite-two-way-sync|SQLite Two-Way Sync|Keep two SQLite databases the same in both directions.
+replication-lag-auditor|Replication Lag Auditor|Find database copies that fall behind.
++recovery-agent|Recovery Runbooks|Follow a recovery plan step by step, with proof of each.
+incident-recovery-timeline-audit|Incident Timeline Audit|Check how fast faults were found and fixed.
+## Look after storage
+disk-health-counter-audit|Disk Health Audit|Notice when a disk's error counters rise.
+scrub-coverage-auditor|Scrub Coverage Auditor|Find storage pools that are overdue for a scrub.
+storage-capacity-forecaster|Storage Forecaster|Estimate when your storage will be full.
+storage-io-budget-planner|Storage Speed Planner|See if a workload fits what your disks can do.
+zfs-vdev-tolerance-lab|ZFS Failure Lab|See which disk failures a ZFS pool survives.
+raid-capacity-estimator|RAID Capacity|See how much space your disks give in each RAID layout.
+file-block-change-map|File Change Map|Show which parts of a large file changed.
+transfer-integrity-check|Transfer Check|Check that two files are exactly the same.
++secure-transfer-engine|Secure Transfer|Download a file in parallel parts and verify it.
+chunk-reassembly-lab|Chunk Reassembly Lab|Put verified pieces back together in any order.
+## Watch and explain
++crash-cause-finder|Crash Cause Finder|Find out if a Linux computer crashed or lost power.
++cross-platform-agent|System Snapshot Agent|Log processor, memory and disk use on any computer.
++grafana-dashboards|Grafana Dashboards|Generate a ready network dashboard for Grafana.
++supervision-freshness-matrix|Freshness Matrix|See which status reports are too old to trust.
++escalation-delivery-ledger|Alert Delivery Ledger|Send each alert once, and retry only what failed.
+event-window-coalescer|Event Grouper|Group repeated alerts into one.
+availability-error-budget|Uptime Budget|Work out uptime and the downtime you have left.
+request-slo-budget-audit|Request Error Budget|Work out how fast errors use up your target.
+histogram-quantile-audit|Honest Percentiles|Merge timing histograms without guessing.
++postgresql-ha-transport|PostgreSQL TLS Probe|Check a database's secure connection without logging in.
+# network
+## Test the speed
++speedtest-server|Speedtest Server|Test your own link from a browser.
++multiwan-speedtest|Multi-WAN Speedtest|Test several internet lines at once.
++bdix-speedtest-discovery|BDIX Speedtest Finder|Sort out usable speed test servers in Bangladesh.
+speedtest-report-dashboard|Speedtest Dashboard|Turn speed test results into one web page.
+speedtest-repeatability-audit|Speedtest Repeatability|See if your speed results are steady enough to trust.
+local-http-speedtest-lab|Local Speedtest Lab|Measure transfers inside one computer.
+iperf-json-summary|iPerf Summary|Turn iperf3 output into a short, private report.
+parallel-stream-throughput-audit|Parallel Stream Audit|Add up parallel transfers without counting time twice.
+latency-sample-summary|Latency Summary|Sum up ping times, loss and variation.
+bufferbloat-comparison-audit|Bufferbloat Check|Measure the delay a busy line adds.
+packet-loss-burst-audit|Packet Loss Bursts|See whether packets are lost one by one or in bursts.
+bandwidth-delay-budget|Bandwidth-Delay Budget|Work out the window size a fast, long link needs.
+## Watch the network
++netops-command-center|NetOps Command Center|See devices and services on one page.
++network-topology-ui|Network Map|Draw an interactive map of your network.
++network-exporters|Network Exporter|Give Prometheus your Linux network counters.
++equipment-monitor|Equipment Monitor|Check that your network equipment answers.
++device-manager|Device Manager|Keep a list of your equipment with names and roles.
++ethernet-health-collector|Ethernet Health|Check link speed, duplex and errors on Linux.
+link-counter-delta|Link Counter Delta|Turn two counter readings into traffic speed.
+aligned-counter-window-audit|Aligned Counters|Add traffic from several lines only when the times match.
++netops-tank|NetOps Notebook|Store and search your own fix-it notes.
++cloudflare-tunnel-monitor|Cloudflare Tunnel Monitor|Check whether a Cloudflare Tunnel is healthy.
+## Use several internet lines
++pcc-observability|PCC Observability|See how a MikroTik shares traffic between lines.
+wan-lane-allocator|WAN Lane Allocator|Split a transfer over several lines by capacity.
+wan-distribution-auditor|WAN Distribution Audit|Compare the real traffic split with your plan.
++routeros-queue-monitor|RouterOS Queue Monitor|See the speed and drops of each MikroTik queue.
++router-config-collector|Router Config Collector|Take a router inventory without private details.
+token-bucket-replay|Token Bucket Replay|See how a traffic limit treats bursts.
+deficit-round-robin-lab|Fair Queue Lab|See how routers share a line fairly.
+## Plan addresses and routes
+cidr-overlap-audit|Subnet Overlap Audit|Find address ranges that collide.
+subnet-allocation-planner|Subnet Planner|Hand out address ranges that never overlap.
+dhcp-lease-conflict-audit|DHCP Conflict Audit|Find one address given to two devices.
+vlan-membership-auditor|VLAN Auditor|Find mismatched VLAN settings before you apply them.
+mtu-overhead-planner|MTU Planner|Work out the packet size that fits through a tunnel.
+route-selection-lab|Route Selection Lab|See why a router picks one route over another.
++vpn-conflict-diagnostics|VPN Conflict Finder|Find VPNs that fight over the same routes.
+dns-ttl-cache-replay|DNS Cache Replay|See when a cached DNS answer goes stale.
+service-port-conflict-auditor|Port Conflict Auditor|Find two services that want the same port.
+topology-resilience-lab|Resilience Lab|See which paths remain when a link fails.
+network-flow-capacity-lab|Bottleneck Finder|Find the most a network can carry, and where it stops.
+clock-exchange-bounds|Clock Offset Bounds|Estimate how far apart two clocks are.
++bilingual-url-sync|Bilingual URL Sync|Match Bangla and English pages and plan redirects.
+# door
+## Who gets in
++mikrotik-new-device-gate|New Device Gate|Hold every new device on your network until you approve it.
+acl-shadow-auditor|Firewall Shadow Audit|Find firewall rules that never take effect.
+dns-suffix-policy-lab|DNS Policy Lab|Test which domains your rules allow or block.
+argv-policy-lab|Command Policy Lab|Allow only the exact commands on your list.
++execution-revocation|Execution Revocation|Withdraw permission before a protected step runs.
++windows-jea-adapter|Windows JEA Adapter|Let helpers see chosen Windows services and nothing more.
+## Keys and certificates
+ssh-ed25519-key-inventory-audit|SSH Key Audit|Check your SSH keys and find duplicates.
+certificate-lifetime-auditor|Certificate Lifetimes|Find certificates that expire soon.
++pki-inventory|PKI Inventory|Read your certificates and their dates.
++signed-release-pipeline|Signed Releases|Sign a release and check the signature.
+## Trust, but check
+audit-journal-chain|Tamper-Evident Journal|Notice if anyone changed your audit records.
+json-pointer-redactor|JSON Redactor|Hide chosen values before you share a file.
+zip-release-safety-auditor|ZIP Safety Audit|Look for traps in a ZIP file before you open it.
+# roof
+## Run jobs
+durable-local-job-queue|Durable Job Queue|Queue jobs in SQLite so none get lost.
+job-critical-path-analyzer|Critical Path Analyzer|Find the jobs that decide when everything is done.
++typed-workflow-admission|Workflow Admission|Refuse badly formed job requests.
++scheduled-preflight-evidence|Preflight Evidence|Decide if an earlier check is still good enough.
++enabled-timer-recovery-plan|Timer Recovery Plan|Recover only the timers that should be running.
++automation-handoff-auditor|Automation Handoff Audit|Move cloud jobs home without gaps or doubles.
++downstream-receipt-reconciler|Receipt Reconciler|Find out if a job arrived without sending it again.
++revision-scan-coverage|Scan Coverage|Check that every revision was really scanned.
+retry-backoff-policy|Retry Timing|Work out how long to wait before trying again.
+## Release with care
+api-contract-compatibility-audit|API Compatibility Audit|Find API changes that would break someone.
+ci-matrix-coverage-auditor|CI Matrix Auditor|Find test combinations that never ran.
+benchmark-regression-gate|Benchmark Gate|Catch it when a change makes things slower.
+artifact-dependency-closure|Dependency Closure|Find missing or unused parts of a release.
+## Handle data safely
+config-constraint-auditor|Config Rules Audit|Check settings against rules without showing them.
+config-drift-audit|Config Drift Audit|See which settings changed, without their contents.
+atomic-json-state-store|Safe JSON Store|Save small state files that survive a crash.
+jsonl-contract-auditor|JSON Lines Auditor|Check that every record has the right fields.
+framed-stream-codec|Framed Stream Codec|Send whole messages over a broken-up stream.
