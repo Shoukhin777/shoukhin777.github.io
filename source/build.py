@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the pages of Open House from tools.txt. Usage: python source/build.py   (Python 3.10 or later)"""
+"""Builds the pages of No Place Like 127.0.0.1 from tools.txt. Usage: python source/build.py   (Python 3.10 or later)"""
 import json, html
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; O = HERE.parent
@@ -52,7 +52,7 @@ def page(key, title, desc, main, cls=''):
 </head>
 <body data-room="{key}" class="{cls}">
 <a class="skip" href="#main">Skip to the tools</a>
-<header><a class="mark" href="/" data-go>Open House</a><nav><button type="button" id="open-find">Find a tool</button><a href="https://github.com/Shoukhin777">GitHub</a></nav></header>
+<header><a class="mark" href="/" data-go>No Place Like 127.0.0.1</a><nav><button type="button" id="open-find">Find a tool</button><a href="https://github.com/Shoukhin777">GitHub</a></nav></header>
 <div id="stage" aria-hidden="true">{HOMEPIC if key == 'home' else pic(f'poster-{key}', 'alt=""')}<canvas></canvas></div>
 <nav id="pins" aria-label="Rooms">{pins}</nav>
 {main}
@@ -60,18 +60,18 @@ def page(key, title, desc, main, cls=''):
 </body>
 </html>
 '''
-def foot(): return '<footer><p>Open House is the home of UnlimitedBD Labs. Built by Shoukhin. The tools are free and open source under the MIT license.</p><p>The light in the model follows the real sun of 21 December, calculated with <a href="https://github.com/Shoukhin777/unlimitedbd-sun-shade-study">Sun and Shade Study</a>.</p><p><a href="https://github.com/Shoukhin777">Shoukhin777 on GitHub</a></p></footer>'
+def foot(): return '<footer><p>No Place Like 127.0.0.1 is the home of UnlimitedBD Labs. Built by Shoukhin. The tools are free and open source under the MIT license.</p><p>The light in the model follows the real sun of 21 December, calculated with <a href="https://github.com/Shoukhin777/unlimitedbd-sun-shade-study">Sun and Shade Study</a>.</p><p><a href="https://github.com/Shoukhin777">Shoukhin777 on GitHub</a></p></footer>'
 def home():
     six = ['unlimitedbd-plan-sheet-maker', 'unlimitedbd-ifc-model-compare', 'unlimitedbd-room-heat-check', 'unlimitedbd-last-machine-standing', 'unlimitedbd-sqlite-two-way-sync', 'unlimitedbd-mcp-receipt-proxy']; idx = {t['slug']: t for k in K for s in T[k] for t in s['tools']}
     still = {k: pic('still-' + k, f'data-loop="/assets/loop-{k}" alt="" loading="lazy" width="960" height="390"') for k in K}
     rooms = ''.join(f'<li><a href="/{k}/" data-go>{still[k]}<span><b>{R[k][0]}</b><i>{n[k]} tools</i></span></a></li>' for k in K)
     m = f'''<main id="main">
-<section class="hero"><h1 tabindex="-1">Open House</h1><p>{ALL} small tools for a house and all that runs in it. Pick a room.</p>
+<section class="hero"><h1 tabindex="-1">No Place Like 127.0.0.1</h1><p>{ALL} small tools for a house and all that runs in it. Pick a room.</p>
 <div class="clock solid"><label for="time">Move the sun</label><input id="time" type="range" min="360" max="1260" step="1" value="720"><output id="clock" for="time">12:00</output></div></section>
 <div class="solid body"><section><h2>Nine rooms</h2><ul class="rooms">{rooms}</ul></section>
 <section id="six"><h2>Six to try first</h2><ul class="tools six">{''.join(tool(idx[s]) for s in six)}</ul></section>{foot()}</div>
 </main>'''
-    return page('home', 'Open House: small tools by Shoukhin', f'{ALL} small, free, open source tools for a house and all that runs in it: buildings, video, heat, local AI, servers, networks and a complete Hackintosh guide.', m)
+    return page('home', 'No Place Like 127.0.0.1: small tools by Shoukhin', f'{ALL} small, free, open source tools for a house and all that runs in it: buildings, video, heat, local AI, servers, networks and a complete Hackintosh guide.', m)
 def band(k, j): return pic(f's-{k}-{j}', 'alt="" loading="lazy" width="1600" height="420"')
 def room(k):
     i = K.index(k); a, b = K[i - 1], K[(i + 1) % len(K)]
@@ -82,7 +82,7 @@ def room(k):
 <div class="solid body">{f'<nav class="shelves" aria-label="Shelves"><ul>{nav}</ul></nav>' if nav else ''}{sh}
 <nav class="next" aria-label="Other rooms"><a href="/{a}/" data-go><span>Room before</span><b>{R[a][0]}</b></a><a href="/{b}/" data-go><span>Next room</span><b>{R[b][0]}</b></a></nav>{foot()}</div>
 </main>'''
-    return page(k, f'{R[k][0]}: {n[k]} tools in Open House', f'{R[k][1]} {n[k]} free, open source tools by Shoukhin.', m, 'room')
+    return page(k, f'{R[k][0]}: {n[k]} tools in No Place Like 127.0.0.1', f'{R[k][1]} {n[k]} free, open source tools by Shoukhin.', m, 'room')
 (O / 'index.html').write_text(home(), encoding='utf-8', newline='\n')
 for k in K: (O / k).mkdir(exist_ok=True); (O / k / 'index.html').write_text(room(k))
 (O / '404.html').write_text(page('home', 'Page not found', 'This page does not exist.', '<main id="main"><section class="hero"><h1 tabindex="-1">Wrong door</h1><p>There is no page at this address. <a href="/">Go back to the house</a> and pick a room.</p></section></main>'))
