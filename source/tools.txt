@@ -1,3 +1,7 @@
+# mac
+## The guide
+## Before you restart
+## Afterwards
 # buildings
 ## Draw and compare
 +plan-sheet-maker|Plan Sheet Maker|Turn a simple floor plan into A3 sheets with dimensions, elevations and schedules.
