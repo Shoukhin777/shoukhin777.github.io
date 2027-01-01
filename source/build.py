@@ -19,12 +19,12 @@ def pic(name, rest): return f'<picture>{av(name)}<img src="/assets/{name}.webp" 
 PH, SQ = '(max-aspect-ratio:8/10)', '(max-aspect-ratio:14/10)'
 HOMEPIC = f'<picture>{av("poster-phone", PH)}<source media="{PH}" srcset="/assets/poster-phone.webp">{av("poster-square", SQ)}<source media="{SQ}" srcset="/assets/poster-square.webp">{av("poster")}<img src="/assets/poster.webp" alt=""></picture>'
 T = read(); E = html.escape; GH = 'https://github.com/Shoukhin777/'
-R = {'buildings': ('Buildings', 'Plans, models and sunlight, checked before anyone builds.'), 'video': ('Video', 'Make it, check it, then let it out of the house.'), 'heat': ('Heat and power', 'Stay cool, and stay on when the mains goes off.'),
+R = {'mac': ('Hackintosh', 'Turn a normal PC into a Mac, from the first look at the parts to the last update.'), 'buildings': ('Buildings', 'Plans, models and sunlight, checked before anyone builds.'), 'video': ('Video', 'Make it, check it, then let it out of the house.'), 'heat': ('Heat and power', 'Stay cool, and stay on when the mains goes off.'),
      'ai': ('Local AI', 'Models and assistants that work on your own machine.'), 'servers': ('Servers', 'Keep the machines running and the backups honest.'), 'network': ('Network', 'Speed, addresses and everything on the wire.'),
      'door': ('Front door', 'Who gets in, and with which key.'), 'roof': ('Rooftop workshop', 'Parts for building tools of your own.')}
 K = list(R); n = {k: sum(len(s['tools']) for s in T[k]) for k in K}; ALL = sum(n.values())
-ART = {'plan-sheet-maker': 'plan', 'ifc-model-compare': 'ifc', 'room-heat-check': 'heat', 'last-machine-standing': 'last', 'sqlite-two-way-sync': 'sync', 'mcp-receipt-proxy': 'receipt'}
-ALT = {'plan': 'A model of a floor plan standing on its drawing sheet', 'ifc': 'Two model houses, the second with its changed parts in orange', 'heat': 'Five tubes filled to different heights', 'last': 'Four computers lying down and one still standing', 'sync': 'Two stacks of disks joined by cables', 'receipt': 'A small printer with a paper receipt'}
+ART = {'plan-sheet-maker': 'plan', 'ifc-model-compare': 'ifc', 'room-heat-check': 'heat', 'last-machine-standing': 'last', 'sqlite-two-way-sync': 'sync', 'mcp-receipt-proxy': 'receipt', 'hackintosh-guide': 'mac'}
+ALT = {'plan': 'A model of a floor plan standing on its drawing sheet', 'ifc': 'Two model houses, the second with its changed parts in orange', 'heat': 'Five tubes filled to different heights', 'last': 'Four computers lying down and one still standing', 'sync': 'Two stacks of disks joined by cables', 'receipt': 'A small printer with a paper receipt', 'mac': 'An open PC on a desk next to a screen that installs a system'}
 def tool(t):
     art = ART.get(t['slug'].replace('unlimitedbd-', '')); url = GH + t['slug']
     im = pic(art, f'alt="{ALT.get(art, "")}" loading="lazy" width="960" height="630"') if art else ''
@@ -68,10 +68,10 @@ def home():
     m = f'''<main id="main">
 <section class="hero"><h1 tabindex="-1">Open House</h1><p>{ALL} small tools for a house and all that runs in it. Pick a room.</p>
 <div class="clock solid"><label for="time">Move the sun</label><input id="time" type="range" min="360" max="1260" step="1" value="720"><output id="clock" for="time">12:00</output></div></section>
-<div class="solid body"><section><h2>Eight rooms</h2><ul class="rooms">{rooms}</ul></section>
+<div class="solid body"><section><h2>Nine rooms</h2><ul class="rooms">{rooms}</ul></section>
 <section id="six"><h2>Six to try first</h2><ul class="tools six">{''.join(tool(idx[s]) for s in six)}</ul></section>{foot()}</div>
 </main>'''
-    return page('home', 'Open House: small tools by Shoukhin', f'{ALL} small, free, open source tools for a house and all that runs in it: buildings, video, heat, local AI, servers and networks.', m)
+    return page('home', 'Open House: small tools by Shoukhin', f'{ALL} small, free, open source tools for a house and all that runs in it: buildings, video, heat, local AI, servers, networks and a complete Hackintosh guide.', m)
 def band(k, j): return pic(f's-{k}-{j}', 'alt="" loading="lazy" width="1600" height="420"')
 def room(k):
     i = K.index(k); a, b = K[i - 1], K[(i + 1) % len(K)]
