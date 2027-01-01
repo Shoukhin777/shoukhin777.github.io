@@ -1,7 +1,15 @@
 # mac
 ## The guide
+hackintosh-guide|Hackintosh Guide|All of it in 15 chapters: parts, BIOS, USB stick, config, installation, updates and help when it does not start.
 ## Before you restart
+hackintosh-hardware-check|Will It Run macOS?|See for each part of your PC whether it works, and up to which macOS.
+hackintosh-graphics-helper|Graphics Helper|Get the right ID for Intel graphics, with the bytes the right way round.
+hackintosh-usb-map-check|USB Map Check|Find mistakes in the map that tells macOS about your USB ports.
+opencore-efi-check|EFI Check|Find missing files and wrong settings before you restart.
 ## Afterwards
+opencore-log-explainer|Log Explainer|Learn where the start stopped and what to try next.
+opencore-update-check|Update Check|See which settings change with a new OpenCore version.
+opencore-safe-share|Safe Share|Show your EFI folder to others without your serial numbers.
 # buildings
 ## Draw and compare
 +plan-sheet-maker|Plan Sheet Maker|Turn a simple floor plan into A3 sheets with dimensions, elevations and schedules.
