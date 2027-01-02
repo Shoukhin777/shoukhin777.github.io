@@ -1,15 +1,26 @@
 # mac
 ## The guide
 hackintosh-guide|Hackintosh Guide|All of it in 15 chapters: parts, BIOS, USB stick, config, installation, updates and help when it does not start.
+hackintosh-troubleshooting|Troubleshooting|Twelve pages for a Hackintosh that starts but has faults: screen, sound, Wi-Fi, Bluetooth, USB, sleep and more.
 ## Before you restart
 hackintosh-hardware-check|Will It Run macOS?|See for each part of your PC whether it works, and up to which macOS.
 hackintosh-graphics-helper|Graphics Helper|Get the right ID for Intel graphics, with the bytes the right way round.
 hackintosh-usb-map-check|USB Map Check|Find mistakes in the map that tells macOS about your USB ports.
 opencore-efi-check|EFI Check|Find missing files and wrong settings before you restart.
+hackintosh-ssdt-helper|SSDT Helper|See which ACPI tables your PC needs, and get them written.
+hackintosh-boot-args|Boot Args|Learn what each boot argument does and which can go.
+hackintosh-amd-patches|AMD Patches|Set the number of cores and renew the patches for an AMD processor.
 ## Afterwards
 opencore-log-explainer|Log Explainer|Learn where the start stopped and what to try next.
 opencore-update-check|Update Check|See which settings change with a new OpenCore version.
 opencore-safe-share|Safe Share|Show your EFI folder to others without your serial numbers.
+## Repairs
+hackintosh-audio-helper|Audio Helper|No sound? See which layout numbers fit your sound chip.
+hackintosh-display-outputs|Display Outputs|Screen black or pink? Get the patch for that output.
+hackintosh-wifi-bluetooth|Wi-Fi and Bluetooth|See which drivers your card needs, in the right order.
+hackintosh-sleep-check|Sleep Check|Find out what wakes the PC up, and how to stop it.
+hackintosh-laptop-helper|Laptop Helper|Trackpad, battery and brightness: the drivers your laptop needs.
+hackintosh-panic-reader|Panic Reader|See which driver was at work when macOS crashed.
 # buildings
 ## Draw and compare
 +plan-sheet-maker|Plan Sheet Maker|Turn a simple floor plan into A3 sheets with dimensions, elevations and schedules.
